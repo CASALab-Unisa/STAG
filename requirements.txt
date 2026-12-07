@@ -1,0 +1,32 @@
+torch>=2.0.0
+torchaudio
+
+# HuggingFace (Qwen2.5-Omni requires a recent transformers release)
+transformers>=4.52.0
+accelerate
+huggingface_hub
+qwen-omni-utils
+
+# Audio
+librosa
+soundfile
+
+# Imaging
+opencv-python
+Pillow
+matplotlib
+
+# Interactive demo (app.py)
+gradio
+
+# NLP (metrics + event extraction + semantic matching)
+rouge
+nltk
+spacy            # + python -m spacy download en_core_web_sm
+sentence-transformers
+certifi
+
+# Utilities
+numpy
+scipy
+tqdm
